@@ -1,12 +1,32 @@
 {
-  "typescript.tsdk": "./node_modules/typescript/lib",
-  "tslint.nodePath": "./node_modules",
+  "cursor.chat.narrowScrollbar": false,
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "files.autoSave": "onFocusChange",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.venv": true,
+    "**/.roo": true,
+    "_archive": true
+  },
   "search.exclude": {
-    "**/node_modules": true,
+    "**/node_modules": false,
     "**/bower_components": true,
     "dist": true,
-    "ui/assets": true
+    "ui/assets": true,
+    ".ruff_cache/**": true,
+    "**/.venv": true,
+    "**/.venv/**": true,
+    "**/featurebyte/**": true,
+    "**/node_modules/**": true,
+    "backups": true,
+    "reference-repos": true,
+    "stubs": true,
+    ".git": true,
+    ".github": true,
+    ".vscode": true
   },
+  "typescript.tsdk": "./node_modules/typescript/lib",
+  "tslint.nodePath": "./node_modules",
   "files.associations": {
     "**/dev/config.json": "jsonc"
   },
